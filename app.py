@@ -6,9 +6,13 @@ Pages:     Dashboard  |  Practice ballot  |  Practice results
 
 from __future__ import annotations
 
+from pathlib import Path
+
 import streamlit as st
 
 from core.theme import apply_theme
+
+DOC_PDF = Path(__file__).parent / "Sahi_Mat_Nepal_Documentation.pdf"
 
 st.set_page_config(
     page_title="Sahi Mat Nepal",
@@ -42,6 +46,16 @@ st.navigation(PAGES).run()
 # Shared sidebar footer (rendered on every page, below that page's own widgets).
 with st.sidebar:
     st.divider()
+    if DOC_PDF.exists():
+        st.download_button(
+            "Download project documentation",
+            data=DOC_PDF.read_bytes(),
+            file_name=DOC_PDF.name,
+            mime="application/pdf",
+            icon=":material/picture_as_pdf:",
+            width="stretch",
+            help="Full technical documentation of the project as a PDF.",
+        )
     st.caption(
         "Sahi Mat Nepal — House of Representatives (FPTP) analytics and an "
         "anonymous ballot-practice tool."
