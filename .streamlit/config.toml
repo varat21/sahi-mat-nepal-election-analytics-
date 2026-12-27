@@ -1,0 +1,43 @@
+# Professional, monochrome light theme (locked: no light/dark toggle).
+# Colours, fonts, radii, spacing and chart palettes live here so the styling is
+# consistent across every page and survives Streamlit upgrades.
+
+[theme]
+base = "light"
+
+# Brand (near-black) accent; keeps white primary-button labels readable.
+primaryColor = "#111827"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F6F6F7"
+textColor = "#111827"
+borderColor = "#E5E7EB"
+linkColor = "#111827"
+
+# Typography
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseFontSize = 15
+headingFontSizes = ["30px", "24px", "19px", "16px", "14px", "12px"]
+headingFontWeights = [700, 600, 600, 600, 600, 600]
+metricValueFontSize = "2.05rem"
+metricValueFontWeight = 700
+linkUnderline = false
+
+# Shape and chrome
+baseRadius = "10px"
+buttonRadius = "10px"
+showWidgetBorder = true
+showSidebarBorder = true
+paddingTop = "1.5rem"
+paddingBottom = "2.5rem"
+
+# Monochrome chart palette (used by Plotly categorical traces).
+chartCategoricalColors = [
+    "#111827", "#4B5563", "#9CA3AF", "#6B7280", "#374151", "#D1D5DB", "#E5E7EB",
+]
+
+# Dataframe chrome
+dataframeHeaderBackgroundColor = "#111827"
+dataframeHeaderTextColor = "#FFFFFF"
+dataframeBorderColor = "#E5E7EB"
